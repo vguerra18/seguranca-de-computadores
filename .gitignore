@@ -1,0 +1,14 @@
+# Build artifacts
+**/*.o
+**/gmon.out
+**/vinicius_mariano_t2_b1_criptografia
+**/vinicius_mariano_t3_b2_esteganografia
+
+# Local/editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Codex/session metadata
+.agents/
+.codex/

@@ -1,0 +1,20 @@
+Trabalho T2 B1 - Criptografia 
+
+Este arquivo sera usado para testar:
+- Criptografia byte a byte
+- Caracteres ASCII comuns
+- Numeros e simbolos
+- Quebras de linha
+
+Aluno: Vinicius Guerra
+Email: vinicius.mariano@estudante.ifms.edu.br
+
+Linha com numeros:
+0123456789
+
+Linha com simbolos:
+!@#$%^&*()_+-={}[]|:;<>,.?/
+
+Linha com espacos no meio da frase para teste completo.
+
+FIM DO ARQUIVO TESTE.
